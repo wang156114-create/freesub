@@ -6,34 +6,6 @@ log-level: info
 proxies:
 - name: 🇨🇿 CZ 01 - xiaohe
   type: vless
-  server: 188.253.23.41
-  port: 443
-  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aiyawoqushangtoule.dpdns.org
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.LV.CMLiussss.net
-    headers:
-      Host: aiyawoqushangtoule.dpdns.org
-- name: 🇨🇿 CZ 02 - xiaohe
-  type: vless
-  server: 162.159.153.4
-  port: 443
-  uuid: f2a73750-3087-48ff-a763-1348c15dce68
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: rayan-007.maxima.dpdns.org
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: rayan-007.maxima.dpdns.org
-- name: 🇨🇿 CZ 03 - xiaohe
-  type: vless
   server: 95.182.80.144
   port: 8443
   uuid: 2db97b2a-8ce7-484c-99b2-51d96e563937
@@ -50,15 +22,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇨🇿 CZ 01 - xiaohe
-  - 🇨🇿 CZ 02 - xiaohe
-  - 🇨🇿 CZ 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇨🇿 CZ 01 - xiaohe
-  - 🇨🇿 CZ 02 - xiaohe
-  - 🇨🇿 CZ 03 - xiaohe
 rules:
 - MATCH,PROXIES
