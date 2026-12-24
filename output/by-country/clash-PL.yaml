@@ -30,17 +30,6 @@ proxies:
   skip-cert-verify: true
   servername: None
 - name: 🇵🇱 PL 04 - xiaohe
-  type: vmess
-  server: 178.95.224.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.95.224.15
-- name: 🇵🇱 PL 05 - xiaohe
   type: vless
   server: 212.2.39.52
   port: 443
@@ -52,18 +41,7 @@ proxies:
     public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
   servername: 8d3887t.nl25.h1clayd.shop
   client-fingerprint: chrome
-- name: 🇵🇱 PL 06 - xiaohe
-  type: vmess
-  server: 178.95.224.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇵🇱 PL 07 - xiaohe
+- name: 🇵🇱 PL 05 - xiaohe
   type: vmess
   server: 84.20.4.84
   port: 1270
@@ -74,6 +52,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇵🇱 PL 06 - xiaohe
+  type: vmess
+  server: 178.95.224.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.95.224.15
+- name: 🇵🇱 PL 07 - xiaohe
+  type: vmess
+  server: 178.95.224.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
