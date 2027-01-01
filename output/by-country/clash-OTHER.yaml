@@ -5,49 +5,49 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  type: vless
-  server: 188.114.99.137
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 02 - xiaohe
   type: vmess
-  server: 104.17.134.117
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  server: 172.64.155.209
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: vmess.lbw666.dpdns.org
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /ws
+    path: /lMnsZUN4/
     headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 03 - xiaohe
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 02 - xiaohe
   type: vless
-  server: 188.114.97.6
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  server: x9f2.guiming.net
+  port: 8443
+  uuid: cbf3b4be-b3a8-4f70-bd28-988e72f7d46d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: site.check-looks.space
+  servername: x9f2.guiming.net
   network: ws
   ws-opts:
-    path: /
+    path: /d8f3k2m9
     headers:
-      Host: site.check-looks.space
+      Host: x9f2.guiming.net
+- name: 🌐 其他地区 (Other) 03 - xiaohe
+  type: vless
+  server: 104.21.46.87
+  port: 443
+  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: lunex.zonexbest.xyz
+  network: ws
+  ws-opts:
+    path: /Lunex
+    headers:
+      Host: lunex.zonexbest.xyz
 proxy-groups:
 - name: PROXIES
   type: select
